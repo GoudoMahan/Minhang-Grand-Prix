@@ -8,6 +8,8 @@
 
 本版调整沿线建筑立面、植被、道路和下穿通道，增加虚拟街道赛道、横坡、路肩、护墙、围网、标牌、维修区、看台及参考线路，将场景分区整理成 Blender 网格，重建 Cycles 材质、日照及车载相机动画。预览图来自赛道场景的静帧渲染。
 
+网页版从第 53 版赛道网格提取地表、建筑轮廓和树冠位置，以简化建筑体块和树木重建轻量沙盘，保留校园与赛道的相对位置。车载图库由同版 Blender 场景渲染并转为 WebP。路线与参考圈均为虚拟赛道设计数据。校园和地图的上游来源、改编与署名见本页。
+
 ## 地图
 
 地图 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)。OpenStreetMap 数据及其衍生地理数据库适用 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)。上游数据说明见 [SJTU-Minhang / gis](https://github.com/xiaoxiaowilliamwang/SJTU-Minhang/tree/main/gis)。

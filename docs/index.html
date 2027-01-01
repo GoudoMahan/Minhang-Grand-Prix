@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>闵行大奖赛 · 上海交大虚拟街道赛</title>
+<meta name="description" content="在上海交大闵行校区的三维沙盘上体验一圈 5.591 公里的虚拟街道赛。探索 16 个弯道、9° 湖弯与 10 张 Blender 车载实渲图。">
+<meta name="theme-color" content="#101621">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+<script src="viewer.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="brand"><img src="mark.svg" alt=""><div><h1>闵行大奖赛</h1><small>MINHANG GRAND PRIX</small></div></div>
+  <nav aria-label="切换展示方式">
+    <button id="mapTab" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="m12 3 10 5-10 5L2 8zM2 12l10 5 10-5M2 16l10 5 10-5"/></svg><span id="mode">三维赛道</span></button>
+    <button id="photoTab" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M2 7h5l2-3h6l2 3h5v13H2z"/><circle cx="12" cy="13" r="4"/></svg>车载实渲</button>
+  </nav>
+  <div class="links"><a href="https://github.com/GoudoMahan/Minhang-Grand-Prix" target="_blank" rel="noopener">GitHub ↗</a>
+  <a class="download" href="https://github.com/GoudoMahan/Minhang-Grand-Prix/releases/download/v1.0/Minhang_Grand_Prix_v1.0.zip" title="Blender 工程 v1.0 · ZIP 约 935 MB"><svg viewBox="0 0 24 24"><path d="M12 2v13m-6-6 6 6 6-6M3 15v6h18v-6"/></svg>下载<span>模型</span></a></div>
+</header>
+<main id="circuit">
+  <section id="viewport" aria-label="上海交大闵行校区虚拟赛道">
+    <canvas id="model" aria-hidden="true"></canvas>
+    <canvas id="route" role="img" aria-label="交互赛道图。点击弯号跳转，也可以用下方菜单选择弯道。"></canvas>
+    <div class="stats">
+      <strong>上海交大 <b>/</b> 闵行校区<span>虚拟街道赛</span></strong>
+      <div><em>5.591</em> km <i></i><em>16</em> 弯 <i></i><em>9°</em> 最大横坡</div>
+    </div>
+    <div class="tools" aria-label="视图控制">
+      <button id="reset" title="回到全景" aria-label="回到全景"><svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6M9 21H3v-6"/><circle cx="12" cy="12" r="4"/></svg></button>
+      <button id="in" title="放大" aria-label="放大">+</button><button id="out" title="缩小" aria-label="缩小">−</button>
+      <button id="lines" title="切换弯号、路线与纯沙盘" aria-label="切换弯号、路线与纯沙盘"><svg viewBox="0 0 24 24"><path d="M4 8v12m16-4V4M4 8c6 0 10-4 16-4M4 20c6 0 10-4 16-4M9 6v9m6-8v11"/></svg></button>
+    </div>
+    <div class="hint"><span>拖动旋转　右键平移　滚轮缩放</span><span>拖动旋转　双指缩放</span>　点弯号定位</div>
+    <div class="credits"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a> · <a href="https://github.com/GoudoMahan/Minhang-Grand-Prix/blob/main/CREDITS.md" target="_blank" rel="noopener">模型署名</a></div>
+    <div id="status" role="status">正在载入校园沙盘…</div>
+  </section>
+  <footer>
+    <div class="controls">
+      <button id="play" title="播放或暂停参考圈（空格）" aria-label="播放参考圈"><svg viewBox="0 0 24 24"><path d="M6 3v18l15-9z"/></svg></button>
+      <div class="clock"><div>参考圈 <span>/ 1:39.180</span></div><output id="time">0:00.000</output></div>
+      <button id="rate" title="切换播放速度">1×</button>
+      <div class="location">
+        <small><b id="sector">S1</b> <span id="distance">0</span> m</small>
+        <label><span id="place">起终点直道</span>⌄<select id="turn" aria-label="跳转到弯道"><option value="0">起终点直道</option></select></label>
+      </div>
+      <div class="tele"><div><em id="speed">329</em> km/h</div><strong id="gear" title="挡位">8</strong>
+        <div class="pedals"><div>油门 <i><b id="gas"></b></i></div><div>制动 <i><b id="brake"></b></i></div></div>
+      </div>
+    </div>
+    <div class="timeline">
+      <div id="strips"></div>
+      <input type="range" min="0" max="99180" step="1" value="0" id="seek" aria-label="参考圈进度">
+    </div>
+  </footer>
+</main>
+<main id="gallery" hidden>
+  <div class="photo"><img id="hero" alt=""><div class="caption"><small id="counter"></small><h2 id="title"></h2><div id="meta"></div></div>
+    <button id="prev" aria-label="上一处机位">‹</button><button id="next" aria-label="下一处机位">›</button>
+    <button id="locate">在赛道上定位 ↗</button>
+  </div>
+  <div id="strip" aria-label="选择车载机位"></div>
+</main>
+<noscript>打开 JavaScript 即可查看赛道和车载实渲图。</noscript>
+</body>
+</html>
