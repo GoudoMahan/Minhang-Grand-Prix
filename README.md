@@ -2,13 +2,17 @@
 
 **Minhang Grand Prix**　/　Blender 场景与车载相机动画　/　v1.0
 
+**[打开三维赛道预览](https://goudomahan.github.io/Minhang-Grand-Prix/)**　·　[直达 T16 致远湖大弧](https://goudomahan.github.io/Minhang-Grand-Prix/#T16)　·　[看湖弯车载实渲](https://goudomahan.github.io/Minhang-Grand-Prix/#view-4795)
+
+在浏览器里拖动旋转、缩放校园沙盘，点弯号跳转，按播放键看 **1:39.180** 的模拟参考圈。切到「车载实渲」可查看 10 处机位的高清静帧，点「在赛道上定位」可回到相应时刻。复制地址栏的链接就能分享所选弯道或机位。
+
 ![起终点直道的维修楼、发车灯和看台](preview/start.png)
 
 从起终点直道出发，经过三餐和李政道图书馆，穿过思源南路桥洞，再经东转、东区宿舍，沿致远湖的 9° 横坡大弧回到发车线。这是一条基于上海交通大学闵行校区创作的虚拟街道赛道，独立制作，与校方及现实赛事机构无隶属关系。
 
 **[下载模型包 · ZIP](https://github.com/GoudoMahan/Minhang-Grand-Prix/releases/download/v1.0/Minhang_Grand_Prix_v1.0.zip)**　·　[版本说明和 SHA-256](https://github.com/GoudoMahan/Minhang-Grand-Prix/releases/tag/v1.0)　·　[素材署名](CREDITS.md)　·　[许可范围](LICENSE.md)
 
-请下载发行页中的 `Minhang_Grand_Prix_v1.0.zip`。GitHub 自动生成的 Source code 压缩包仅含文档和预览图。
+网页版使用第 53 版赛道简化生成的沙盘，支持 WebGL 2，设备不支持时自动切换到平面图。完整的可编辑 Blender 工程在发行页的 `Minhang_Grand_Prix_v1.0.zip` 中。GitHub 自动生成的 Source code 压缩包不含该工程。
 
 ![R2 全圈示意与主要参数](preview/circuit.svg)
 
@@ -42,4 +46,4 @@
 
 ---
 
-**English** · A fictional 5.591 km, 16-turn street circuit set on the Minhang campus of Shanghai Jiao Tong University. The [v1.0 download](https://github.com/GoudoMahan/Minhang-Grand-Prix/releases/tag/v1.0) includes a self-contained Blender scene with packed textures and a 50 fps onboard camera lap. Open in Blender 5.3.1 and press F12 to render. Independent, unofficial project. See [credits](CREDITS.md) and [license notes](LICENSE.md).
+**English** · [Explore the interactive circuit and onboard stills](https://goudomahan.github.io/Minhang-Grand-Prix/) · A fictional 5.591 km, 16-turn street circuit set on the Minhang campus of Shanghai Jiao Tong University. The [v1.0 download](https://github.com/GoudoMahan/Minhang-Grand-Prix/releases/tag/v1.0) includes a self-contained Blender scene with packed textures and a 50 fps onboard camera lap. Open in Blender 5.3.1 and press F12 to render. Independent, unofficial project. See [credits](CREDITS.md) and [license notes](LICENSE.md).
