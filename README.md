@@ -4,7 +4,7 @@
 
 ![起终点直道的维修楼、发车灯和看台](preview/start.png)
 
-从起终点直道出发，经过三餐、李政道图书馆和东区宿舍，穿过思源南路桥洞，沿致远湖的 9° 横坡大弧回到发车线。这是一条基于上海交通大学闵行校区创作的虚拟街道赛道，独立制作，与校方及现实赛事机构无隶属关系。
+从起终点直道出发，经过三餐和李政道图书馆，穿过思源南路桥洞，再经东转、东区宿舍，沿致远湖的 9° 横坡大弧回到发车线。这是一条基于上海交通大学闵行校区创作的虚拟街道赛道，独立制作，与校方及现实赛事机构无隶属关系。
 
 **[下载模型包 · ZIP](https://github.com/GoudoMahan/Minhang-Grand-Prix/releases/download/v1.0/Minhang_Grand_Prix_v1.0.zip)**　·　[版本说明和 SHA-256](https://github.com/GoudoMahan/Minhang-Grand-Prix/releases/tag/v1.0)　·　[素材署名](CREDITS.md)　·　[许可范围](LICENSE.md)
 
